@@ -1,6 +1,11 @@
-- Python
+- Python in general
   - [Погружение в Python (coursera, ru)](https://www.coursera.org/learn/diving-in-python/) 6 weeks
+  - [Corey Schafer youtube, en](https://www.youtube.com/user/schafer5/playlists) - >150 short videos, quite explaining.
+- asyncio
+  - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
+  - [acyncio в Яндекс (Я не люблю asyncio – Павел Камаев)](https://www.youtube.com/watch?v=OjDAu2DCzt0) - 1h
 
+## ML
 - ML in general
   - [Machine Learning Zero to Hero (Google I/O'19)](https://www.youtube.com/watch?v=VwVg9jCtqaU) - 30m brief intro to ML for coders
   - [Введение в ML (coursera, ru)](https://www.coursera.org/learn/vvedenie-mashinnoe-obuchenie/) - 7 weeks
