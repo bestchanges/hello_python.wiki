@@ -41,8 +41,7 @@
   - asyncio (not yet)
 - project: GitHub languages popularity
 
-## [Session 6](sessions/6/)
-# Session 6 RESTful backend
+## [Session 6](sessions/6/) RESTful backend
 - Flask
   - routes
   - endpoints
