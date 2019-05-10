@@ -1,5 +1,10 @@
 # Study Plan
+## Table of Contens
+- [Sessions](#sessions)
+- [Unscheduled sessions](#unscheduled-sessions)
+- [Backlog](#backlog)
 
+# Sessions
 ## [Session 1](sessions/1/)
 - intro: projects, zen, code_style
 - install & setup (PyCharm)
