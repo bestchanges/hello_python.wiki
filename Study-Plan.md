@@ -126,16 +126,25 @@ Project
 - flask: templates
 - flask: production app server
 
-## Swagger
+## RESTful API
 - swagger tools
   - https://swagger.io/tools/swagger-editor/
   - https://swagger.io/tools/swagger-inspector/
   - https://swagger.io/tools/swagger-codegen/
   - https://swagger.io/tools/swagger-ui/
+  - [PyCharm plugin](https://plugins.jetbrains.com/plugin/8347-swagger)
 - flask 
+  - https://github.com/flask-restful/flask-restful
   - https://github.com/noirbizarre/flask-restplus
+  - https://github.com/rochacbruno/flasgger
 - django
+  - https://github.com/marcgibbons/django-rest-swagger
+  - https://www.django-rest-framework.org/topics/documenting-your-api/
 - aiohttp
+  - https://docs.aiohttp.org/en/stable/third_party.html
+  - https://github.com/maximdanilchenko/aiohttp-apispec
+  - https://github.com/cr0hn/aiohttp-swagger
+
 
 ## jupyter notebooks
 - jupyter notebook 
@@ -145,6 +154,10 @@ Project
 - https://proglib.io/p/jupyter/
 - [JupytherHub in Yandex](https://www.youtube.com/watch?v=I49jOFSCV00&feature=youtu.be&t=211)
 - https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks 
+
+## aiohttp
+- presentations by Svetlov
+- https://docs.aiohttp.org/en/stable/third_party.html
 
 # Backlog
 
@@ -162,9 +175,12 @@ Project
 - test performance of web-service
 - Django web site
 - desktop UI (with Tkinter?)
-- aiohttp web
 - ML
 - [name mangling](https://dbader.org/blog/meaning-of-underscores-in-python) - Refer to part about `__var`
+- clean code: codestyle
+  - https://landscape.io/#
+  - https://www.python.org/dev/peps/pep-0008/
+  - pycodestyle
 
 # Backlog projects
 + trading bot
