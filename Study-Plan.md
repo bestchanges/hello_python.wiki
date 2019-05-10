@@ -78,6 +78,7 @@ Project
 - assert
 - mocking: functions, files, etc.
 - coverage
+  - https://coverage.readthedocs.io/en/coverage-4.2/index.html
 - docstrings
 - doc generation
 
@@ -125,6 +126,17 @@ Project
 - flask: templates
 - flask: production app server
 
+## Swagger
+- swagger tools
+  - https://swagger.io/tools/swagger-editor/
+  - https://swagger.io/tools/swagger-inspector/
+  - https://swagger.io/tools/swagger-codegen/
+  - https://swagger.io/tools/swagger-ui/
+- flask 
+  - https://github.com/noirbizarre/flask-restplus
+- django
+- aiohttp
+
 ## jupyter notebooks
 - jupyter notebook 
 - jupyterhub 
@@ -143,7 +155,9 @@ Project
 - type hints https://www.python.org/dev/peps/pep-0484/
 - docker+python
 - docker-compose
-- queues: rabbitmq
+- queues
+  - rabbitmq
+  - nameko
 - QA automation
 - test performance of web-service
 - Django web site
