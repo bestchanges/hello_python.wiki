@@ -1,4 +1,3 @@
-# Study Plan
 ## Table of Contens
 - [Sessions](#sessions)
 - [Unscheduled sessions](#unscheduled-sessions)
