@@ -4,6 +4,10 @@
 - asyncio
   - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
   - [acyncio в Яндекс (Я не люблю asyncio – Павел Камаев)](https://www.youtube.com/watch?v=OjDAu2DCzt0) - 1h
+- aiohttp
+  - [Введение в aiohttp. Андрей Светлов](https://www.youtube.com/watch?v=F6sa6G0lJCk) - 40min
+  - [Aiohttp от автора (Андрей Светлов)](https://www.youtube.com/watch?v=5NrnBu1vcKo) - 40min
+  - [Asyncio/Aiohttp — предел производительности](https://www.youtube.com/watch?v=ctLi6_mrPLc&t=433s) - 20min
 
 ## ML
 - ML in general
