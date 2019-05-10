@@ -10,6 +10,8 @@
 - Tensorflow
   - [Getting Started with TensorFlow 2.0 (Google I/O'19)](https://www.youtube.com/watch?v=lEljKc9ZtU8) 30m
 
+- Data Analysys
+  - [Специализация Машинное обучение и анализ данных (coursera, ru)](https://www.coursera.org/specializations/machine-learning-data-analysis) - 4 courses, 
 - NLP
   - [Stanford CS224N: NLP with Deep Learning](https://www.youtube.com/watch?v=8rXD5-xhemo&list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z) - 20 lectures of 1:20 each
 - Deep Learning
