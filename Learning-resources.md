@@ -1,6 +1,7 @@
 - Python in general
   - [Погружение в Python (coursera, ru)](https://www.coursera.org/learn/diving-in-python/) 6 weeks
   - [Corey Schafer youtube, en](https://www.youtube.com/user/schafer5/playlists) - >150 short videos, quite explaining.
+  - [Raymond Hettinger, 2013 (Youtube, en)](https://www.youtube.com/watch?v=OSGv2VnC0go)  - Фантастически зажигательная лекция от python core developer. Про pythonic way. С множеством примеров, из проектов.
 - asyncio
   - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
   - [acyncio в Яндекс (Я не люблю asyncio – Павел Камаев)](https://www.youtube.com/watch?v=OjDAu2DCzt0) - 1h
