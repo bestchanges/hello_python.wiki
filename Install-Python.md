@@ -1,0 +1,10 @@
+# From source on ubuntu linux
+- https://docs.python.org/3/using/unix.html#building-python
+
+```
+1. download XZ sources from python.org
+2. tar xpf Python-3.7.3.tar.xz
+3. sudo apt-get install libffi-dev zlib1g-dev
+4. ./configure
+5. make && sudo make altinstall
+```
