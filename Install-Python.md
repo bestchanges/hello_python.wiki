@@ -1,6 +1,6 @@
 # using https://github.com/pyenv/pyenv
 Great tool !
-- [install it](https://github.com/pyenv/pyenv-installer)
+- [install it](https://github.com/pyenv/pyenv-installer) ([windows](https://github.com/pyenv-win/pyenv-win), (mac)[https://github.com/pyenv/pyenv#homebrew-on-macos])
 - satisfy [prerequisites](https://github.com/pyenv/pyenv/wiki/common-build-problems#prerequisites)
 ```
 pyenv install 3.7.3
