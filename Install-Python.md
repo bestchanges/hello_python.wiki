@@ -1,7 +1,9 @@
 # using https://github.com/pyenv/pyenv
 Great tool !
+- [install it](https://github.com/pyenv/pyenv-installer)
+- satisfy [prerequisites](https://github.com/pyenv/pyenv/wiki/common-build-problems#prerequisites)
 ```
-pyenv install 3.7
+pyenv install 3.7.3
 ```
 
 # From source on ubuntu linux
