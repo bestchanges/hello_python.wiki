@@ -1,3 +1,9 @@
+# using https://github.com/pyenv/pyenv
+Great tool !
+```
+pyenv install 3.7
+```
+
 # From source on ubuntu linux
 - https://docs.python.org/3/using/unix.html#building-python
 
