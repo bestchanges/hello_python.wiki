@@ -4,6 +4,7 @@
   - [Raymond Hettinger, 2013 (Youtube, en)](https://www.youtube.com/watch?v=OSGv2VnC0go)  - 40min, Фантастически зажигательная лекция от python core developer. Про pythonic way. С множеством примеров, из проектов.
 - asyncio
   - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
+  - [Asyncio «Asyncio сегодня и завтра»](https://www.youtube.com/watch?v=3rSAtD2gKQE) youtube, 1h -обзор развития asyncio, архитектура async await, как правильно asyncio
   - [acyncio в Яндекс (Я не люблю asyncio – Павел Камаев)](https://www.youtube.com/watch?v=OjDAu2DCzt0) - 1h
 - aiohttp
   - [Введение в aiohttp. Андрей Светлов](https://www.youtube.com/watch?v=F6sa6G0lJCk) - 40min
