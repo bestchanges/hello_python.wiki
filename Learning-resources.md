@@ -23,6 +23,12 @@
   - [Getting Started with TensorFlow 2.0 (Google I/O'19)](https://www.youtube.com/watch?v=lEljKc9ZtU8) 30m
   - [Introduction to TensorFlow from deeplearning.ai (coursera)](https://www.coursera.org/learn/introduction-tensorflow) - 4 weeks
 
+- Libs
+  - https://scikit-learn.org/stable/
+  - numpy - numeric calculations
+  - pandas - data tables
+  - matplotlib - visualization
+
 - Data Analysys
   - [Специализация Машинное обучение и анализ данных (coursera, ru)](https://www.coursera.org/specializations/machine-learning-data-analysis) - 4 courses, 
 - NLP
