@@ -18,6 +18,7 @@
   - [Введение в ML (coursera, ru)](https://www.coursera.org/learn/vvedenie-mashinnoe-obuchenie/) - 7 weeks
   - [Школа анализа данных Yandex, ru](https://yandexdataschool.ru/edu-process/courses/machine-learning) - 24 lectures 
   - [Open Machine Learning Course](https://mlcourse.ai/) is an open Machine Learning course by OpenDataScience. The course is designed to perfectly balance theory and practice. 
+  - Курс по машинному обучению и анализу данных [Data Mining in Action](http://dmia.space/) - онлайн курс готовится к выпуску.
   - Машинное обучение на ФКН ВШЭ [wiki](http://wiki.cs.hse.ru/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_1), [github](https://github.com/esokolov/ml-course-hse) - 12 lectures, 7 projects, competitions etc.
 
 - Tensorflow
