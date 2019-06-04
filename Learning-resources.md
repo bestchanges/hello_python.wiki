@@ -2,7 +2,7 @@
   - [Погружение в Python (coursera, ru)](https://www.coursera.org/learn/diving-in-python/) 6 weeks
   - [Corey Schafer youtube, en](https://www.youtube.com/user/schafer5/playlists) - >150 short videos, quite explaining.
   - [Raymond Hettinger, 2013 (Youtube, en)](https://www.youtube.com/watch?v=OSGv2VnC0go)  - 40min, Фантастически зажигательная лекция от python core developer. Про pythonic way. С множеством примеров, из проектов.
-  - [Brandon Rhodes: All Your Ducks In A Row: Data Structures in the Std Lib and Beyond - PyCon 2014](https://www.youtube.com/watch?v=fYlnfvKVDoM) - Типы данных в Python в сравнении c C. Подвохи Array и зачем нужны NumPy, как хранится tuple, и пр.
+  - [Brandon Rhodes: All Your Ducks In A Row: Data Structures in the Std Lib and Beyond - PyCon 2014](https://www.youtube.com/watch?v=fYlnfvKVDoM) - Типы данных в Python в сравнении c C. Подвохи Array и зачем нужны NumPy. "Собаки зарытые" какие в list, а какие в dict. Как хранится tuple, и пр.
 - asyncio
   - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
   - [Asyncio «Asyncio сегодня и завтра»](https://www.youtube.com/watch?v=3rSAtD2gKQE) youtube, 1h -обзор развития asyncio, архитектура async await, как правильно asyncio
