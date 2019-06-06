@@ -5,6 +5,7 @@
 - Особенности, детали, нюансы 
   - [Brandon Rhodes: All Your Ducks In A Row: Data Structures in the Std Lib and Beyond - PyCon 2014](https://www.youtube.com/watch?v=fYlnfvKVDoM) - Типы данных в Python. Подвохи Array и зачем нужны NumPy. "Собаки зарытые" какие в list, а какие в dict. Как хранится tuple. Полезные функции в модуле heapq, и др.
   - [Указатели в Python - статья на Хабре](https://habr.com/en/company/mailru/blog/454324/) - изменяемые и неизменяемые объекты, сравнение c C
+  - [Global Interpreter Lock](https://realpython.com/python-gil/)
 - asyncio
   - [Андрей Светлов: "Подводные камни asyncio"](https://www.youtube.com/watch?v=GLN_xo4Awcc&) - 1h
   - [Asyncio «Asyncio сегодня и завтра»](https://www.youtube.com/watch?v=3rSAtD2gKQE) youtube, 1h -обзор развития asyncio, архитектура async await, как правильно asyncio
