@@ -4,7 +4,8 @@
   - [Raymond Hettinger, 2013 (Youtube, en)](https://www.youtube.com/watch?v=OSGv2VnC0go)  - 40min, Фантастически зажигательная лекция от python core developer. Про pythonic way. С множеством примеров, из проектов.
 - Особенности, детали, нюансы 
   - [Brandon Rhodes: All Your Ducks In A Row: Data Structures in the Std Lib and Beyond - PyCon 2014](https://www.youtube.com/watch?v=fYlnfvKVDoM) - Типы данных в Python. Подвохи Array и зачем нужны NumPy. "Собаки зарытые" какие в list, а какие в dict. Как хранится tuple. Полезные функции в модуле heapq, и др.
-  - (Modern Dictionaries by Raymond Hettinger)[https://www.youtube.com/watch?v=p33CVV29OG8] - 1h эволюция хранения данных в dict от 1960х и до OrderedDict.
+  - [Modern Dictionaries by Raymond Hettinger](https://www.youtube.com/watch?v=p33CVV29OG8) - 1h эволюция хранения данных в dict от 1960х и до OrderedDict.
+  - [Raymond Hettinger - Super considered super! - PyCon 2015](https://www.youtube.com/watch?v=EiOglTERPEo) - 40m, показано, насколько крут super() в Python, OrderedCounter за пару строчек кода (в районе 28 минуты)
   - [Указатели в Python - статья на Хабре](https://habr.com/en/company/mailru/blog/454324/) - изменяемые и неизменяемые объекты, сравнение c C
   - [Global Interpreter Lock](https://realpython.com/python-gil/)
 - asyncio
