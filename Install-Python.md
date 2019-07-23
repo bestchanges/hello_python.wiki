@@ -3,7 +3,14 @@ Great tool !
 - install it [linux/unix](https://github.com/pyenv/pyenv-installer), [windows](https://github.com/pyenv-win/pyenv-win), [mac](https://github.com/pyenv/pyenv#homebrew-on-macos)
 - satisfy [prerequisites](https://github.com/pyenv/pyenv/wiki/common-build-problems#prerequisites)
 ```
-pyenv install 3.7.3
+# Let's install new version
+$ pyenv install 3.7.3
+$ cd ~/project
+# Activate version for the current directory ~/project
+$ pyenv local 3.7.3
+# check version:
+$ python --version
+Python 3.7.3
 ```
 
 # From source on ubuntu linux
