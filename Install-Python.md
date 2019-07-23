@@ -5,8 +5,8 @@ Great tool !
 ```
 # Let's install new version
 $ pyenv install 3.7.3
+# Let's activate version for the current directory ~/project
 $ cd ~/project
-# Activate version for the current directory ~/project
 $ pyenv local 3.7.3
 # check version:
 $ python --version
